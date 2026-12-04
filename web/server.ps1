@@ -243,6 +243,7 @@ try {
                     ".js"   { $response.ContentType = "application/javascript" }
                     ".json" { $response.ContentType = "application/json" }
                     ".png"  { $response.ContentType = "image/png" }
+                    ".ico"  { $response.ContentType = "image/x-icon" }
                     ".jpg"  { $response.ContentType = "image/jpeg" }
                     ".jpeg" { $response.ContentType = "image/jpeg" }
                     ".webp" { $response.ContentType = "image/webp" }
